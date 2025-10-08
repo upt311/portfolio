@@ -245,13 +245,13 @@ document.querySelectorAll('input, textarea').forEach(input => {
         if (this.hasAttribute('required') && !this.value.trim()) {
             this.style.borderColor = '#ef4444';
         } else {
-            this.style.borderColor = '#e5e7eb';
+            this.style.borderColor = '#374151';
         }
     });
     
     input.addEventListener('input', function() {
         if (this.style.borderColor === 'rgb(239, 68, 68)') {
-            this.style.borderColor = '#e5e7eb';
+            this.style.borderColor = '#374151';
         }
     });
 });
